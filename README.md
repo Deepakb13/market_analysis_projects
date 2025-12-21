@@ -29,10 +29,12 @@ rather than execution-level optimization.
 - Breadth-based insights into market strength and weakness
 
 ### 4. Regime-Based Portfolio Allocation (Exploratory)
-- Conceptual multi-asset portfolio framework
-- Dynamic allocation based on market regimes
+- Conceptual multi-asset portfolio allocation framework
+- Dynamic exposure adjustment based on market regimes
 - Portfolio-level comparison against static allocation
-- Focus on structural behavior rather than production-grade execution
+- Exploratory implementation with simplified execution logic
+- Focus on structural portfolio behavior rather than production-grade results
+
 
 ---
 
