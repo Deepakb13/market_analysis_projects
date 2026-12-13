@@ -1,0 +1,7 @@
+# Fetched BSE index history (regenerated on demand by src/utils.py)
+data/bse_index_history/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
